@@ -6,7 +6,7 @@ services:
     environment:
       POSTGRES_DB: ${DB_NAME:-regulei_db}
       POSTGRES_USER: ${DB_USER:-regulei_user}
-      POSTGRES_PASSWORD: ${DB_PASSWORD:-troque_esta_senha_local
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-troque_esta_senha_local}
     ports:
       - "${DB_PORT:-5432}:5432"
     volumes:
