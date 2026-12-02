@@ -79,7 +79,9 @@ public UserResponseDTO login(LoginRequestDTO dto, HttpServletRequest request, Ht
     UserPrincipal principal = (UserPrincipal) authentication.getPrincipal();
     return modelMapper.map(principal.getUser(), UserResponseDTO.class);
 }
-
+    public UserResponseDTO getCurrentUser(UserPrincipal principal){
+        return modelMapper.map(principal.getUser(), UserResponseDTO.class);
+    }
 
 
 }
